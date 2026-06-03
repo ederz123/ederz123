@@ -19,4 +19,4 @@ Estudante de **Engenharia da Computação** na UFRN (4º período). Sou um entus
 - [ ] Redes de Computadores e Protocolos
 ---
 
-"O céu não é o limite, é apenas o começo." 🌌
+
